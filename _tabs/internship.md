@@ -1,7 +1,7 @@
 ---
 title: Internship
 icon: fas fa-briefcase-medical
-order: 1
+order: 2
 ---
 
 Here are my posts regarding my internship at Tooth Matters!

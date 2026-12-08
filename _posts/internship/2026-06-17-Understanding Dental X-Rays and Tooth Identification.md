@@ -9,7 +9,13 @@ A tooth can look completely ordinary from the outside, and an X-ray can still re
 
 ## Learning to Read Dental X-Rays
 
-I was introduced to two types of dental radiographs: periapical (PA) and panoramic (OPG). A PA radiograph focuses on an individual tooth and the area around its root, while an OPG provides a broader view of the teeth and jaws.
+I was introduced to two types of dental radiographs: periapical (PA) and panoramic (OPG).
+
+| Radiograph | What it shows |
+| --- | --- |
+| **Periapical (PA)** | An individual tooth and the area around its root |
+| **Panoramic (OPG)** | A broader view of the teeth and jaws |
+
 
 These images can reveal problems that are difficult to spot during a visual examination. For example, dental decay may appear as a darker area on an X-ray because the affected tissue allows more X-rays to pass through it. Dark areas do not always indicate decay, however, and have to be interpreted alongside the other findings.
 
@@ -27,7 +33,22 @@ This showed me that radiographs do more than help dentists examine teeth. They a
 
 I was also introduced to the FDI tooth notation system, which assigns a tooth a two-digit number according to its quadrant and position from the midline. For example, tooth 11 is the upper right central incisor, while tooth 36 is the lower left first molar.
 
-Letters can be added to specify the surfaces involved in treatment: M for mesial (facing the midline), D for distal (facing away from the midline), O for occlusal (the chewing surface of back teeth), B for buccal (facing the cheek), L for lingual (facing the tongue), and I for incisal (the biting edge of front teeth). For example, MO indicates the mesial and occlusal surfaces.
+![FDI tooth numbering chart](/assets/img/fdi.jpeg){: width="420" }
+_Source: expatdental_
+
+Letters can be added to specify the surfaces involved in treatment:
+
+- **M — Mesial:** facing the midline
+- **D — Distal:** facing away from the midline
+- **O — Occlusal:** the chewing surface of back teeth
+- **B — Buccal:** facing the cheek
+- **L — Lingual:** facing the tongue
+- **I — Incisal:** the biting edge of front teeth
+
+For example, **MO** indicates the mesial and occlusal surfaces.
+
+![Dental surface chart](/assets/img/surfaces.jpeg){: width="480" }
+_Source: expatdental_
 
 The dentist explained that recording the correct tooth and surface matters for both clinical documentation and administrative purposes, including subsidy claims and audits. A record needs to specify what treatment was performed and where, rather than simply stating that a patient received a filling.
 

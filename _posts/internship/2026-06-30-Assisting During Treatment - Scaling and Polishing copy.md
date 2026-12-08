@@ -2,7 +2,7 @@
 title: Assisting During Treatment -  Scaling and Polishing
 date: 2026-06-30 12:00:00 +0800
 categories: [Internship]
-description: Assisting with scaling, polishing and Prophy-Jet cleaning, and adaptiing care to each patient.
+description: Assisting with scaling, polishing and Prophy-Jet cleaning, and adapting care to each patient.
 ---
 
 During my internship at Tooth Matters, I helped with several stages of scaling and polishing, from preparing materials to assisting the dentist during treatment. I learned to coordinate my movements with the dentist's work, and I loved noticing how the procedure was adapted to different patients.

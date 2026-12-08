@@ -1,32 +1,298 @@
 ---
 layout: page
 title: Home
+molaris_url: ""
+molaris_image: /assets/img/molaris-preview.png
 ---
 
 <h2 id="welcome">Welcome!</h2>
+
 <p>
   Hi, I'm Andrea Chua, an aspiring dentist. This site is where I share my research,
-  internships and clinical reflections.
+  internships, projects and clinical reflections.
   <a href="{{ '/about/' | relative_url }}">Read more about me &rarr;</a>
 </p>
 
-<div class="row g-4 mb-5 mt-2">
-  <div class="col-md-6">
-    <a href="{{ '/research/' | relative_url }}" class="quick-link-card d-block px-3 py-4 text-center h-100">
-      <i class="fas fa-flask fa-3x mb-3 mt-2"></i>
-      <div class="quick-link-title mb-2">Research</div>
-    </a>
+
+<div class="portfolio-home">
+
+  <h2 class="portfolio-heading">
+    What I’ve been working on:
+  </h2>
+
+
+  <!-- ===== Retrieve posts automatically ===== -->
+
+  {% assign internship_posts = '' | split: ',' %}
+  {% assign research_posts = '' | split: ',' %}
+
+  {% for category in site.categories %}
+    {% assign category_name = category[0] | downcase %}
+
+    {% if category_name == 'internship' or category_name == 'internships' %}
+      {% assign internship_posts = internship_posts | concat: category[1] %}
+    {% elsif category_name == 'research' %}
+      {% assign research_posts = research_posts | concat: category[1] %}
+    {% endif %}
+
+  {% endfor %}
+
+  {% assign internship_posts = internship_posts | uniq | sort: 'date' | reverse %}
+  {% assign research_posts = research_posts | uniq | sort: 'date' | reverse %}
+
+
+  <!-- ========================================
+       PROJECTS CARD
+       ======================================== -->
+
+  <section class="portfolio-card project-card">
+
+    <!-- Left column -->
+
+    <div class="project-left">
+
+      <div class="project-preview"
+           role="img"
+           aria-label="Preview of the Molaris platform"
+           style="background-image: url('{{ page.molaris_image | relative_url }}');">
+
+        {% if page.molaris_url and page.molaris_url != empty %}
+
+          <a href="{{ page.molaris_url }}"
+             class="project-open"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            Open
+            <i class="fas fa-external-link-alt"></i>
+
+          </a>
+
+        {% else %}
+
+          <span class="project-open project-open-disabled"
+                title="Molaris is currently in development">
+
+            Open
+            <i class="fas fa-external-link-alt"></i>
+
+          </span>
+
+        {% endif %}
+
+      </div>
+
+      <h2 class="portfolio-card-title">
+        Projects
+      </h2>
+
+    </div>
+
+
+    <!-- Right column -->
+
+    <div class="project-right">
+
+      <div class="project-description">
+
+        <span class="project-featured">
+          Featured
+        </span>
+
+        <h3 class="project-name">
+          MOLARIS
+        </h3>
+
+        <p>
+          Insert project description here.
+        </p>
+
+      </div>
+
+      <a href="{{ '/projects/' | relative_url }}"
+         class="portfolio-view-button">
+
+        View Project &rarr;
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- ========================================
+       INTERNSHIP AND RESEARCH CARDS
+       ======================================== -->
+
+  <div class="portfolio-card-grid">
+
+
+    <!-- ===== Internship ===== -->
+
+    <section class="portfolio-card category-card internship-card">
+
+      <div class="portfolio-banner"
+           role="img"
+           aria-label="Dental treatment room"
+           style="background-image: url('{{ '/assets/img/internship2.jpeg' | relative_url }}');">
+      </div>
+
+      <h2 class="portfolio-card-title">
+        Internship
+      </h2>
+
+
+      <!-- Latest three posts -->
+
+      <div class="portfolio-post-list">
+
+        {% for post in internship_posts limit:3 %}
+
+          <div class="portfolio-post-line">
+
+            <a href="{{ post.url | relative_url }}"
+               class="portfolio-post-link"
+               title="{{ post.title | escape }}">
+
+              {{ post.title | escape }}
+
+            </a>
+
+            {% if forloop.last and internship_posts.size > 3 %}
+
+              <span class="portfolio-more-count">
+                +{{ internship_posts.size | minus: 3 }}
+              </span>
+
+            {% endif %}
+
+          </div>
+
+        {% endfor %}
+
+      </div>
+
+
+      <div class="portfolio-card-footer">
+
+        <a href="{{ '/internship/' | relative_url }}"
+           class="portfolio-view-button">
+
+          View {{ internship_posts.size }} Posts &rarr;
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===== Research ===== -->
+
+    <section class="portfolio-card category-card research-card">
+
+      <div class="portfolio-banner"
+           role="img"
+           aria-label="Dental instruments"
+           style="background-image: url('{{ '/assets/img/research3.jpeg' | relative_url }}');">
+      </div>
+
+      <h2 class="portfolio-card-title">
+        Research
+      </h2>
+
+
+      <!-- Latest three posts -->
+
+      <div class="portfolio-post-list">
+
+        {% for post in research_posts limit:3 %}
+
+          <div class="portfolio-post-line">
+
+            <a href="{{ post.url | relative_url }}"
+               class="portfolio-post-link"
+               title="{{ post.title | escape }}">
+
+              {{ post.title | escape }}
+
+            </a>
+
+            {% if forloop.last and research_posts.size > 3 %}
+
+              <span class="portfolio-more-count">
+                +{{ research_posts.size | minus: 3 }}
+              </span>
+
+            {% endif %}
+
+          </div>
+
+        {% endfor %}
+
+      </div>
+
+
+      <div class="portfolio-card-footer">
+
+        <a href="{{ '/research/' | relative_url }}"
+           class="portfolio-view-button">
+
+          View {{ research_posts.size }} Posts &rarr;
+
+        </a>
+
+      </div>
+
+    </section>
+
   </div>
-  <div class="col-md-6">
-    <a href="{{ '/internship/' | relative_url }}" class="quick-link-card d-block px-3 py-4 text-center h-100">
-      <i class="fas fa-briefcase-medical fa-3x mb-3 mt-2"></i>
-      <div class="quick-link-title mb-2">Internships</div>
-    </a>
-  </div>
+
 </div>
 
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
 
-<h3 id="latest-updates">Latest Updates</h3>
-<p>My newest posts:</p>
+    if (
+      !('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return;
+    }
 
-{% include post-cards.html posts=site.posts limit=3 %}
+    const cards = document.querySelectorAll(
+      '.portfolio-home .portfolio-card'
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          const delay = entry.target.classList.contains('research-card')
+            ? 150
+            : 0;
+
+          setTimeout(() => {
+            entry.target.classList.add('is-visible');
+          }, delay);
+
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    }, {
+      threshold: 0.15
+    });
+
+    cards.forEach(card => {
+      card.classList.add('reveal-pending');
+      observer.observe(card);
+    });
+
+  });
+</script>

@@ -1,7 +1,7 @@
 ---
 title: Research
 icon: fas fa-microscope   # You can change this FontAwesome icon!
-order: 2
+order: 3
 ---
 
 Here are my posts regarding dental research!
