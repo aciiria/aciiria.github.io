@@ -11,7 +11,7 @@ A tooth can look completely ordinary from the outside, and an X-ray can still re
 
 I was introduced to two types of dental radiographs: periapical (PA) and panoramic (OPG).
 
-![OPG and periapical X-ray side by side](/assets/img/opg-pa.png){: width="600" }
+![OPG and periapical X-ray side by side](/assets/img/OPG-PA.png){: width="600" }
 *Panoramic view (OPG, left) and close-up view (PA, right). Adapted from [Box Hill North Dental](https://www.boxhillnorthdental.com.au/dental-x-rays-explained-why-you-need-them-what-your-dentist-can-see/).*
 
 | Radiograph | What it shows |
