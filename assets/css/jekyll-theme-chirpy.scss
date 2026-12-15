@@ -370,6 +370,11 @@ a:hover { color: var(--dental-teal-dark); }
 
 }
 
+@media (max-width: 576px) {
+  .content .portfolio-home h2.portfolio-heading {
+    font-size: 1.2rem !important;
+  }
+}
 
 /* ==================================================
    SHARED WHITE CARDS
@@ -832,7 +837,7 @@ a:hover { color: var(--dental-teal-dark); }
 .portfolio-card-footer {
 
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
 
   /* Align both buttons at the bottom */
 
@@ -847,7 +852,7 @@ a:hover { color: var(--dental-teal-dark); }
 
 .portfolio-card-footer .portfolio-view-button {
 
-  width: 78%;
+  width: 100%;
 
 }
 
@@ -972,7 +977,7 @@ a:hover { color: var(--dental-teal-dark); }
 
   .portfolio-card-footer .portfolio-view-button {
 
-    width: 86%;
+    width: 100%;
 
   }
 
@@ -1005,7 +1010,7 @@ a:hover { color: var(--dental-teal-dark); }
 
   .portfolio-card-footer .portfolio-view-button {
 
-    width: 78%;
+    width: 100%;
 
   }
 
@@ -1110,19 +1115,24 @@ a:hover { color: var(--dental-teal-dark); }
 @media (max-width: 576px) {
 
   .content .post-cards a.post-link-card {
-    flex-direction: column-reverse;
-    align-items: stretch;
-    gap: 12px;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px !important;
   }
 
-  .post-card-thumbnail {
-  display: block;
+  .content .post-cards .post-link-title {
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
 
-  flex: 0 0 160px;
-  width: 160px;
-  min-width: 0;
+  .content .post-cards .post-link-desc {
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
 
-  aspect-ratio: 4 / 3;
+  .content .post-cards .post-link-meta,
+  .content .post-cards .post-link-meta i {
+    font-size: 0.7rem;
   }
 
 }
@@ -1133,48 +1143,66 @@ body:has(.post-cards):not(:has(.portfolio-home)) #panel-wrapper {
   display: none !important;
 }
 
-body:has(.post-cards):not(:has(.portfolio-home)) #main-wrapper main {
-  flex: 1 1 100%;
-  width: 100%;
-  max-width: 95%;
-  min-width: 0;
+@media (min-width: 768px) {
+  body:has(.post-cards):not(:has(.portfolio-home)) #main-wrapper main {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 95%;
+    min-width: 0;
+  }
 }
 
 /* ===== Compact category post cards ===== */
 
-.content .post-cards a.post-link-card {
-  gap: 16px !important;
-
-  padding-top: 14px !important;
-  padding-bottom: 14px !important;
-
-  min-height: 0 !important;
-  height: auto !important;
-}
-
 .content .post-cards .post-card-thumbnail {
-  flex: 0 0 160px !important;
+  flex: 0 0 25% !important;
+  width: 25% !important;
+  max-width: none !important;
+  height: auto !important;
 
-  width: 160px !important;
-  max-width: 160px !important;
-  height: 120px !important;
-
-  aspect-ratio: 4 / 3;
+  aspect-ratio: auto;
+  align-self: stretch;
 
   background-size: cover;
   background-position: center;
+  border-radius: 0;
 }
 
-/* Mobile layout */
+
+
+/* ===== Mobile post card layout ===== */
 
 @media (max-width: 576px) {
-  .content .post-cards .post-card-thumbnail {
-    flex: none !important;
 
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
+  .content .post-cards a.post-link-card {
+    display: block !important;
+    padding: 14px !important;
   }
+
+    .content .post-cards .post-card-information {
+    display: block;
+    width: 100%;
+    padding: 0 !important;
+  }
+
+  .content .post-cards .post-card-thumbnail {
+    display: none !important;
+  }
+
+  .content .post-cards .post-link-title {
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+
+  .content .post-cards .post-link-desc {
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+
+  .content .post-cards .post-link-meta {
+    font-size: 0.7rem;
+  }
+
 }
 
 /* Hide Recently Updated throughout the website */
@@ -1191,10 +1219,59 @@ body:has(.portfolio-home) #panel-wrapper {
 
 /* Maintain breathing room on the right */
 
-body:has(.portfolio-home) #main-wrapper main {
-  flex: 1 1 100%;
-  width: 100%;
-  max-width: 85%;
-  min-width: 0;
+@media (min-width: 768px) {
+  body:has(.portfolio-home) #main-wrapper main {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 85%;
+    min-width: 0;
+  }
 }
 
+/* Hide the default homepage title */
+
+body:has(.portfolio-home) #main-wrapper main h1:first-child {
+  display: none !important;
+}
+
+/* ===== Edge-to-edge desktop thumbnails ===== */
+
+@media (min-width: 577px) {
+
+  .content .post-cards a.post-link-card {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    overflow: hidden;
+  }
+
+  .content .post-cards .post-card-information {
+    padding: 14px 24px !important;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .content .post-cards .post-card-thumbnail {
+    flex: 0 0 25% !important;
+    width: 25% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    aspect-ratio: auto !important;
+    align-self: stretch !important;
+
+    background-size: cover !important;
+    background-position: center;
+    border-radius: 0 !important;
+  }
+
+}
+
+/* Hide the post navigation arrows on the bottom of each post */
+.post-navigation {
+  display: none !important;
+}

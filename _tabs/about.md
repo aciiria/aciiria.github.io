@@ -4,13 +4,16 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-## Who am I?
-Hi! I'm Andrea, a student with a growing interest in dentistry and the intersection of science, precision and creativity.
+Hi! I’m Andrea, a 2026 graduate of NUS High School and an aspiring dentist.
 
-I've always enjoyed working with my hands, whether through drawing, experimenting with different art mediums or taking on creative projects. I find satisfaction in paying attention to the little details and turning ideas into something tangible. This appreciation for hands-on work is one of the things that drew me towards dentistry.
+I've always loved working with my hands, whether it's drawing, experimenting with different art mediums or finding something new to make. I enjoy projects that require patience and attention to detail, especially when I can see something gradually take shape. This was one of the things that initially drew me to dentistry.
 
 ## Why Dentistry?
-I'm fascinated by how dentistry combines scientific knowledge with practical skill, from understanding the intricacies of oral anatomy to using precision and dexterity to restore function and improve someone's confidence in their smile. Through my experiences at Tooth Matters, I've also had the opportunity to observe clinical procedures and gain a better appreciation for the work that goes on behind the scenes of a dental practice.
+What interests me about dentistry is how much goes into treating something as seemingly small as a tooth. I love that it is a field where scientific understanding, problem-solving and hands-on skills all matter.
 
-## Other interests!
-Outside of dentistry and science, I enjoy art, exploring creative ideas and learning about things that pique my curiosity. This website is a space for me to document my experiences, explore developments in dentistry and share what I learn along the way. I'm excited to see where this journey takes me!
+During my six-month internship at Tooth Matters, I had the opportunity to observe a variety of dental procedures. Often, I would leave the clinic with more questions than I had when I arrived. These experiences led me to read further into different treatment techniques and dental technologies, some of which I've written about on this website.
+
+I'm also particularly interested in how technology is changing dental practice, and I've enjoyed finding ways to explore this through my own projects.
+
+## Beyond Dentistry
+Outside of dentistry, I enjoy painting, experimenting with different art mediums and picking up creative projects in my free time. I'm someone who enjoys figuring out how things work, even if it means spending far too long on the smallest details!

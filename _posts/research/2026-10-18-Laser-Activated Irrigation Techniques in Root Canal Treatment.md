@@ -3,7 +3,6 @@ title: Laser-Activated Irrigation Techniques in Root Canal Treatment
 date: 2026-10-18 12:00:00 +0800
 categories: [Research]
 description: Exploring Photon-Induced Photoacoustic Streaming (PIPS), and Shock Wave-Enhanced Emission Photoacoustic Streaming (SWEEPS).
-thumbnail: /assets/img/thumbnails/pips-sweeps.png
 ---
 
 When I first learnt about root canal treatment, I assumed the hardest part was shaping the narrow canals with tiny files before sealing them up. I was surprised to discover that even after instrumentation, large portions of the root canal walls can remain untouched, making thorough disinfection difficult. During my internship, seeing cases that required specialist referrals made me curious about what makes certain root canal treatments so challenging. This led me to explore **Photon-Induced Photoacoustic Streaming (PIPS)** and **Shock Wave-Enhanced Emission Photoacoustic Streaming (SWEEPS)**, two laser-activated irrigation techniques designed to help cleaning solutions reach areas that conventional syringe irrigation struggles to access.

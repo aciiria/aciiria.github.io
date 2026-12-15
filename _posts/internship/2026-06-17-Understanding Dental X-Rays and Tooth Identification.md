@@ -11,11 +11,13 @@ A tooth can look completely ordinary from the outside, and an X-ray can still re
 
 I was introduced to two types of dental radiographs: periapical (PA) and panoramic (OPG).
 
+![OPG and periapical X-ray side by side](/assets/img/opg-pa.png){: width="600" }
+*Panoramic view (OPG, left) and close-up view (PA, right). Adapted from [Box Hill North Dental](https://www.boxhillnorthdental.com.au/dental-x-rays-explained-why-you-need-them-what-your-dentist-can-see/).*
+
 | Radiograph | What it shows |
 | --- | --- |
 | **Periapical (PA)** | An individual tooth and the area around its root |
 | **Panoramic (OPG)** | A broader view of the teeth and jaws |
-
 
 These images can reveal problems that are difficult to spot during a visual examination. For example, dental decay may appear as a darker area on an X-ray because the affected tissue allows more X-rays to pass through it. Dark areas do not always indicate decay, however, and have to be interpreted alongside the other findings.
 
@@ -33,8 +35,8 @@ This showed me that radiographs do more than help dentists examine teeth. They a
 
 I was also introduced to the FDI tooth notation system, which assigns a tooth a two-digit number according to its quadrant and position from the midline. For example, tooth 11 is the upper right central incisor, while tooth 36 is the lower left first molar.
 
-![FDI tooth numbering chart](/assets/img/fdi.jpeg){: width="420" }
-_Source: expatdental_
+![FDI tooth numbering chart](/assets/img/fdi2.png){: width="700" }
+*FDI tooth numbering by quadrant. Adapted from [Expat Dental](https://www.expatdental.com/dental-patients/tooth-charts/).*
 
 Letters can be added to specify the surfaces involved in treatment:
 
@@ -47,8 +49,8 @@ Letters can be added to specify the surfaces involved in treatment:
 
 For example, **MO** indicates the mesial and occlusal surfaces.
 
-![Dental surface chart](/assets/img/surfaces.jpeg){: width="480" }
-_Source: expatdental_
+![Diagram labelling tooth surfaces, including mesial and distal](/assets/img/surfaces2.png){: width="500" }
+*Common tooth surfaces and their names. Adapted from [Expat Dental](https://www.expatdental.com/dental-patients/tooth-charts/).*
 
 The dentist explained that recording the correct tooth and surface matters for both clinical documentation and administrative purposes, including subsidy claims and audits. A record needs to specify what treatment was performed and where, rather than simply stating that a patient received a filling.
 
