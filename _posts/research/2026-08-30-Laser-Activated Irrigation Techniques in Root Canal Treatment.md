@@ -1,6 +1,6 @@
 ---
 title: Laser-Activated Irrigation Techniques in Root Canal Treatment
-date: 2026-10-18 12:00:00 +0800
+date: 2026-08-30 12:00:00 +0800
 categories: [Research]
 description: Exploring Photon-Induced Photoacoustic Streaming (PIPS), and Shock Wave-Enhanced Emission Photoacoustic Streaming (SWEEPS).
 ---

@@ -1,6 +1,6 @@
 ---
 title: Computational Approaches to Clear Aligner Treatment Staging
-date: 2026-10-18 12:00:00 +0800
+date: 2026-08-12 12:00:00 +0800
 categories: [Research]
 description: Exploring how software plans tooth movement for clear aligners using path planning, machine learning, and force simulation, and why those plans can be hard to predict in practice.
 ---
